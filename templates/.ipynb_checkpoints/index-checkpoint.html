@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>
+        Molecule Similarity Search
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            Molecule Similarity Search
+        </h1>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="query"
+                placeholder="Enter SMILES"
+            >
+
+            <select id="top_n">
+
+                <option value="3">
+                    Top 3
+                </option>
+
+                <option value="5">
+                    Top 5
+                </option>
+
+                <option value="10" selected>
+                    Top 10
+                </option>
+
+            </select>
+
+            <button id="search-btn">
+
+                Search
+
+            </button>
+
+        </div>
+
+        <div id="results"></div>
+
+    </div>
+
+    <script src="/static/script.js">
+
+    </script>
+
+</body>
+</html>

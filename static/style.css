@@ -1,0 +1,226 @@
+body {
+
+    font-family: "Times New Roman", serif;
+
+    background: linear-gradient(
+        to right,
+        #dbeafe,
+        #eef2ff
+    );
+
+    margin: 0;
+
+    padding: 0;
+
+    color: #222;
+
+    font-weight: bold;
+}
+
+/* Main container */
+.container {
+
+    width: 85%;
+
+    margin: auto;
+
+    padding: 30px;
+}
+
+/* Title */
+h1 {
+
+    color: #1e3a8a;
+
+    font-size: 48px;
+
+    font-weight: bold;
+
+    margin-bottom: 30px;
+
+    text-align: center;
+}
+
+/* Search row */
+.search-box {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+/* Input box */
+input {
+
+    width: 50%;
+
+    min-width: 250px;
+
+    padding: 12px;
+
+    font-size: 18px;
+
+    font-family: "Times New Roman", serif;
+
+    font-weight: bold;
+
+    border: 2px solid #64748b;
+
+    border-radius: 10px;
+
+    background-color: white;
+
+    transition: 0.3s;
+}
+
+input:focus {
+
+    outline: none;
+
+    border-color: #2563eb;
+
+    box-shadow: 0 0 8px #93c5fd;
+}
+
+/* Dropdown */
+select {
+
+    padding: 12px;
+
+    font-size: 18px;
+
+    font-family: "Times New Roman", serif;
+
+    font-weight: bold;
+
+    border: 2px solid #64748b;
+
+    border-radius: 10px;
+
+    background-color: white;
+
+    color: black;
+
+    cursor: pointer;
+}
+
+/* Search button */
+button {
+
+    padding: 12px 22px;
+
+    font-size: 18px;
+
+    font-family: "Times New Roman", serif;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    background: linear-gradient(
+        to right,
+        #2563eb,
+        #4f46e5
+    );
+
+    color: white;
+
+    border: none;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+button:hover {
+
+    transform: scale(1.05);
+
+    background: linear-gradient(
+        to right,
+        #1d4ed8,
+        #4338ca
+    );
+}
+
+/* Results section */
+#results {
+
+    margin-top: 30px;
+}
+
+/* Result cards */
+.card {
+
+    background: white;
+
+    margin-top: 18px;
+
+    padding: 18px;
+
+    border-radius: 14px;
+
+    box-shadow: 0 4px 10px rgba(
+        0,
+        0,
+        0,
+        0.15
+    );
+
+    border-left: 8px solid #2563eb;
+
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 14px rgba(
+        0,
+        0,
+        0,
+        0.2
+    );
+}
+
+/* Rank heading */
+.card h3 {
+
+    margin-top: 0;
+
+    color: #1d4ed8;
+}
+
+/* Responsive design */
+@media screen and (max-width: 768px) {
+
+    h1 {
+
+        font-size: 36px;
+    }
+
+    input {
+
+        width: 100%;
+    }
+
+    .search-box {
+
+        flex-direction: column;
+    }
+
+    button,
+    select {
+
+        width: 100%;
+    }
+}
